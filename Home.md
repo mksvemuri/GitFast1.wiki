@@ -47,7 +47,7 @@ Welcome to the GitFast1 wiki!
    71  ls -lrt
    72  cat 30Nov_2.py
    73  git diff master..01Dec2019_Branch
-   74  git merge 01Dec2019_Branch
+   74  git merge 01Dec2019_Branch (changes in branch will merged in master)
    75  git checkout master
    76  git merge 01Dec2019_Branch
    77  history 50
